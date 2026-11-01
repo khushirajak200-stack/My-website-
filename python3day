@@ -1,0 +1,18 @@
+x = int(input("Enter a number (1-7): "))
+
+if x == 1:
+  print("The first day is Sunday.")
+elif x == 2:
+  print("The second day is Monday.")
+elif x == 3:
+  print("The third day is Tuesday.")  # Day 3
+elif x == 4:
+  print("The fourth day is Wednesday.")
+elif x == 5:
+  print("The fifth day is Thursday.")
+elif x == 6:
+  print("The sixth day is Friday.")
+elif x == 7:
+  print("The seventh day is Saturday.")
+else:
+  print("Please enter a number from 1 - 7.")
