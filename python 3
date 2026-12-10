@@ -1,0 +1,23 @@
+def main():
+    print("--- Sum of Two Numbers ---")
+    
+    try:
+        # Take input from the user and convert it to a float (handles both integers and decimals)
+        num1 = float(input("Enter the first number: "))
+        num2 = float(input("Enter the second number: "))
+        
+        # Calculate the sum
+        total = num1 + num2
+        
+        # Display the result (removes '.0' if the answer is a whole number)
+        if total.is_integer():
+            print(f"The sum is: {int(total)}")
+        else:
+            print(f"The sum is: {total}")
+            
+    except ValueError:
+        # Catch errors if the user types letters or symbols instead of numbers
+        print("Invalid input! Please enter valid numeric values.")
+
+if __name__ == "__main__":
+    main()
